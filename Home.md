@@ -1,0 +1,2 @@
+This project or repository is used to test a more or less simple database tool. It shall help us (or you) to manage the family's budget.
+In a first step, we will create the database interface as well as the corresponding tests. Having done this, which means we can add, delete and search for entries within various tables, we can build a simple command line interface which provides a view interfaces for adding, deleting, and printing lists.
